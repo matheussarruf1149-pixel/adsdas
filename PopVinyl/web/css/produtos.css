@@ -1,0 +1,141 @@
+
+.catalog-header {
+    padding: 65px 0 35px;
+}
+
+.catalog-header h1 {
+    margin-top: 8px;
+    color: var(--text);
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: -1.5px;
+}
+
+.catalog-header p {
+    margin-top: 10px;
+    color: var(--secondary);
+    font-size: 14px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding-bottom: 75px;
+}
+
+.product-card {
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+
+    backdrop-filter: saturate(180%) blur(20px);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.025);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.product-image {
+    height: 245px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: rgba(0, 0, 0, 0.025);
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-placeholder {
+    color: #86868b;
+    font-size: 42px;
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.product-code {
+    color: var(--secondary);
+    font-size: 11px;
+}
+
+.product-info h2 {
+    margin: 10px 0;
+    color: var(--text);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.product-edition,
+.product-stock {
+    color: var(--secondary);
+    font-size: 12px;
+}
+
+.product-edition {
+    margin-bottom: 18px;
+}
+
+.product-price {
+    margin-bottom: 8px;
+    color: var(--text);
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.product-stock {
+    margin-bottom: 17px;
+}
+
+.product-info form {
+    display: flex;
+}
+
+.product-info button {
+    width: 100%;
+}
+
+.empty-products {
+    grid-column: 1 / -1;
+    padding: 55px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.empty-products h2 {
+    margin-bottom: 10px;
+    color: var(--text);
+    font-size: 20px;
+}
+
+.empty-products p {
+    color: var(--secondary);
+}
+
+@media (max-width: 850px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
